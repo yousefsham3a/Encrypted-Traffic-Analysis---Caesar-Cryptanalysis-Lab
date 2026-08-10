@@ -1,0 +1,156 @@
+/* ==========================================================================
+   CipherLab — Responsive Styles
+   ========================================================================== */
+
+/* Tablet: <= 1024px */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablet / small laptop: <= 860px */
+@media (max-width: 860px) {
+  .steps-grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 14px;
+  }
+  .step-connector {
+    display: none;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: <= 640px */
+@media (max-width: 640px) {
+  .header-inner {
+    padding: 12px 16px;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  .header-nav {
+    gap: 14px;
+  }
+
+  .header-nav a {
+    font-size: 0.82rem;
+  }
+
+  .hero {
+    padding: 48px 16px 40px;
+  }
+
+  .hero-decor {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .section {
+    padding: 28px 16px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .card-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .input-actions {
+    flex-direction: column;
+  }
+
+  .input-actions .btn {
+    width: 100%;
+  }
+
+  .input-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .stat-value {
+    font-size: 1.2rem;
+  }
+
+  .results-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar-controls {
+    flex-direction: column;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .results-status-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .result-top {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .selected-panel-body {
+    width: 100%;
+  }
+
+  .selected-text {
+    white-space: normal;
+  }
+}
+
+/* Small mobile: <= 375px */
+@media (max-width: 375px) {
+  .hero-title {
+    font-size: 1.7rem;
+  }
+
+  .brand-name {
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    font-size: 0.85rem;
+    padding: 10px 16px;
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <style>
+      .ring { fill: none; stroke: #35e0ff; stroke-width: 2.4; }
+      .lock { fill: none; stroke: #7c5cff; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a0e14"/>
+  <circle class="ring" cx="32" cy="32" r="26" stroke-dasharray="4 6"/>
+  <circle class="ring" cx="32" cy="32" r="17"/>
+  <path class="ring" d="M32 15v5M32 44v5M49 32h-5M20 32h-5" stroke-dasharray="0"/>
+  <rect class="lock" x="26" y="28" width="12" height="10" rx="1.8"/>
+  <path class="lock" d="M28.5 28v-2.6a3.5 3.5 0 0 1 7 0V28"/>
+  <circle cx="32" cy="33" r="1.6" fill="#35e0ff"/>
+</svg>
